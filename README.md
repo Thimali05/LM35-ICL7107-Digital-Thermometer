@@ -47,11 +47,7 @@ The original assignment report documents:
 
 *Original media files are being added separately. The full student assignment report and native EasyEDA project are not published here until personal metadata and group-project sharing rights have been reviewed.*
 
-## Contributors
 
-**Dulwan Dahan** and **U. S. T. Perera** — IE2044 Group 1 academic project, SLIIT.
-
-Documentation is based on the group's final assignment report. This repository describes the completed project and its engineering process, without claiming independently verified performance figures.
 
 ## Tools and technologies
 
