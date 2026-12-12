@@ -112,17 +112,3 @@ These images show the manually fabricated PCB during the manufacturing and assem
 
 ---
 
-## Contributors
-
-- **Dulwan Dahan**
-- **U. S. T. Perera**
-
-Group 1 — IE2044 Final Assignment
-
----
-
-## Notes
-
-- This repository documents a **group academic project**.
-- The original assignment report contains additional details on simulation, testing, PCB design, and fabrication.
-- The full report and native project files can be added later if you decide they are appropriate for public release.
