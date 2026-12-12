@@ -9,7 +9,7 @@ This project measures temperature using an **LM35 temperature sensor**, converts
 ## Real Working Prototype
 
 <p align="center">
-  <img src="media/powered-prototype.jpg" alt="Powered LM35 digital thermometer prototype" width="420"/>
+  <img src="assets/media/powered-prototype.jpg" alt="Powered LM35 digital thermometer prototype" width="420"/>
 </p>
 
 The photograph above shows the **powered prototype** displaying a live temperature reading on the fabricated PCB.
@@ -20,7 +20,7 @@ The photograph above shows the **powered prototype** displaying a live temperatu
 
 GitHub README files do not always provide reliable inline playback for local MP4 files, so the demonstration video is linked below:
 
-- [▶ Watch the demonstration video](media/demonstration.mp4)
+- [▶ Watch the demonstration video](assets/media/demonstration.mp4)
 
 You can also use the prototype image above as the preview image for the video section.
 
@@ -43,7 +43,7 @@ You can also use the prototype image above as the preview image for the video se
 ## Breadboard Prototype
 
 <p align="center">
-  <img src="media/breadboard.jpeg" alt="Breadboard implementation of the digital thermometer" width="420"/>
+  <img src="assets/media/breadboard.jpeg" alt="Breadboard implementation of the digital thermometer" width="420"/>
 </p>
 
 Before PCB fabrication, the circuit was tested on a breadboard to verify that the sensor, ADC, and displays worked correctly under real operating conditions.
@@ -53,7 +53,7 @@ Before PCB fabrication, the circuit was tested on a breadboard to verify that th
 ## Circuit Simulation
 
 <p align="center">
-  <img src="simulation/temperature-30C.png" alt="Proteus simulation output at 30 degrees Celsius" width="760"/>
+  <img src="assets/simulation/temperature-30C.png" alt="Proteus simulation output at 30 degrees Celsius" width="760"/>
 </p>
 
 The circuit was first validated in **Proteus**. The simulation verified that the system correctly converted the LM35 sensor output and displayed the corresponding temperature value. Additional simulations were tested for **20°C**, **27°C**, and **30°C**.
@@ -63,7 +63,7 @@ The circuit was first validated in **Proteus**. The simulation verified that the
 ## PCB Design
 
 <p align="center">
-  <img src="hardware/pcb-layout.png" alt="Single-layer PCB layout designed in EasyEDA" width="500"/>
+  <img src="assets/hardware/pcb-layout.png" alt="Single-layer PCB layout designed in EasyEDA" width="500"/>
 </p>
 
 The PCB was designed in **EasyEDA** as a **single-layer board**. Manual routing was used to keep the design suitable for local fabrication.
@@ -74,12 +74,12 @@ The PCB was designed in **EasyEDA** as a **single-layer board**. Manual routing 
 
 ### Etched Board
 <p align="center">
-  <img src="media/etched-board.jpeg" alt="Etched PCB board" width="360"/>
+  <img src="assets/media/etched-board.jpeg" alt="Etched PCB board" width="360"/>
 </p>
 
 ### Assembled Board Before Full Power Test
 <p align="center">
-  <img src="media/assembled-board.jpeg" alt="Assembled PCB before full test" width="360"/>
+  <img src="assets/media/assembled-board.jpeg" alt="Assembled PCB before full test" width="360"/>
 </p>
 
 These images show the manually fabricated PCB during the manufacturing and assembly stages.
