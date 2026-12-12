@@ -1,54 +1,128 @@
 # LM35–ICL7107 Digital Thermometer
 
-**A microcontroller-free temperature measurement and digital display system** designed, simulated, prototyped, and built on a manually fabricated single-layer PCB for **IE2044 — System Modeling and Prototyping**, Sri Lanka Institute of Information Technology (SLIIT).
+A **microcontroller-free digital thermometer** designed and implemented for **IE2044 – System Modeling and Prototyping** at **Sri Lanka Institute of Information Technology (SLIIT)**.
 
-## System architecture
+This project measures temperature using an **LM35 temperature sensor**, converts the analog signal into a digital value using the **ICL7107**, and displays the result on **7-segment displays**. The system was developed through **simulation, breadboard verification, PCB design, and manual PCB fabrication**.
 
-![Digital thermometer signal-flow architecture](assets/system.svg)
+---
 
-| Stage | Component | Function |
-| --- | --- | --- |
-| Temperature sensing | LM35 | Produces an analog signal at approximately 10 mV/°C |
-| Analog-to-digital conversion | ICL7107 | Converts the sensor voltage and directly drives the display |
-| Temperature indication | Common-anode seven-segment displays | Displays the measured temperature |
-| Supporting circuitry | Reference, oscillator, filtering and ±5 V supply | Provides conversion scaling and reliable operation |
+## Real Working Prototype
 
-The system does **not** use a microcontroller or require embedded firmware.
+<p align="center">
+  <img src="media/powered-prototype.jpg" alt="Powered LM35 digital thermometer prototype" width="420"/>
+</p>
 
-## Engineering workflow
+The photograph above shows the **powered prototype** displaying a live temperature reading on the fabricated PCB.
 
-1. **Circuit simulation — Proteus:** Modelled the LM35–ICL7107 signal path and checked nominal temperature inputs of 20°C, 27°C and 30°C.
-2. **Breadboard testing:** Assembled and tested the sensor, converter, supporting components and seven-segment displays.
-3. **Schematic capture — EasyEDA:** Recreated the validated circuit for PCB design.
-4. **Single-layer PCB layout:** Manually routed connections to support practical in-house fabrication.
-5. **Physical fabrication and testing:** Transferred the PCB pattern, etched copper, drilled holes, assembled and soldered the circuit, and addressed connectivity issues.
+---
 
-## Hardware and practical engineering
+## Demonstration Video
 
-The PCB was designed for single-layer fabrication, with jumper connections used where routing constraints made them necessary. Practical issues included wiring-induced noise, power-supply stability, seven-segment display brightness, incorrect component footprints, etching irregularities and repaired copper tracks. The layout includes positions for optional filtering components that were not all populated in the final prototype.
+GitHub README files do not always provide reliable inline playback for local MP4 files, so the demonstration video is linked below:
 
-## Validation
+- [▶ Watch the demonstration video](media/demonstration.mp4)
 
-The original assignment report documents:
-- Proteus simulation examples at nominal **20°C, 27°C and 30°C**;
-- Breadboard tests showing the temperature reading responding to ambient changes and hand warming;
-- EasyEDA schematic and single-layer board layout;
-- Photographs of the etched board, assembled PCB and working prototype.
+You can also use the prototype image above as the preview image for the video section.
 
-**Scope:** These are project-reported simulation and qualitative hardware results, not independently calibrated accuracy measurements. The physical prototype uses two display digits, while simulation illustrations show three display positions.
+---
 
-## Project files
+## System Overview
 
-- `assets/system.svg` — engineering signal-flow diagram.
-- `hardware/` — circuit schematic and PCB layout screenshots (in the companion media package).
-- `simulation/` — Proteus simulation screenshots (in the companion media package).
-- `media/` — breadboard, fabrication and powered-prototype photographs plus demonstration video (in the companion media package).
-- `docs/notes.md` — source material and document-sharing notes.
+<p align="center">
+  <img src="assets/system.svg" alt="System architecture diagram" width="760"/>
+</p>
 
-*Original media files are being added separately. The full student assignment report and native EasyEDA project are not published here until personal metadata and group-project sharing rights have been reviewed.*
+### Main Functional Blocks
+- **LM35** – temperature sensor with an output of approximately **10 mV/°C**
+- **ICL7107** – analog-to-digital converter with direct 7-segment display driving
+- **7-segment displays** – temperature output display
+- **Supporting analog circuitry** – reference, oscillator, filtering and power-supply network
 
+---
 
+## Breadboard Prototype
 
-## Tools and technologies
+<p align="center">
+  <img src="media/breadboard.jpeg" alt="Breadboard implementation of the digital thermometer" width="420"/>
+</p>
 
-**LM35 · ICL7107 · Analog Electronics · Seven-Segment Displays · Proteus · EasyEDA · PCB Design · PCB Fabrication · Hardware Testing**
+Before PCB fabrication, the circuit was tested on a breadboard to verify that the sensor, ADC, and displays worked correctly under real operating conditions.
+
+---
+
+## Circuit Simulation
+
+<p align="center">
+  <img src="simulation/temperature-30C.png" alt="Proteus simulation output at 30 degrees Celsius" width="760"/>
+</p>
+
+The circuit was first validated in **Proteus**. The simulation verified that the system correctly converted the LM35 sensor output and displayed the corresponding temperature value. Additional simulations were tested for **20°C**, **27°C**, and **30°C**.
+
+---
+
+## PCB Design
+
+<p align="center">
+  <img src="hardware/pcb-layout.png" alt="Single-layer PCB layout designed in EasyEDA" width="500"/>
+</p>
+
+The PCB was designed in **EasyEDA** as a **single-layer board**. Manual routing was used to keep the design suitable for local fabrication.
+
+---
+
+## PCB Fabrication Process
+
+### Etched Board
+<p align="center">
+  <img src="media/etched-board.jpeg" alt="Etched PCB board" width="360"/>
+</p>
+
+### Assembled Board Before Full Power Test
+<p align="center">
+  <img src="media/assembled-board.jpeg" alt="Assembled PCB before full test" width="360"/>
+</p>
+
+These images show the manually fabricated PCB during the manufacturing and assembly stages.
+
+---
+
+## Engineering Workflow
+
+1. **Designed and simulated** the LM35–ICL7107 thermometer circuit in **Proteus**
+2. **Validated** the circuit on a **breadboard**
+3. Recreated the schematic and designed a **single-layer PCB** in **EasyEDA**
+4. Performed **manual PCB fabrication** using etching and drilling
+5. **Assembled and tested** the final prototype
+
+---
+
+## Challenges Faced
+
+- Maintaining a **single-layer PCB** without track conflicts
+- Reducing **noise** during breadboard testing
+- Ensuring **stable power supply conditions**
+- Matching available **component footprints** with the PCB design
+- Handling **manual etching, drilling, and soldering** challenges
+
+---
+
+## Technologies and Components
+
+**LM35 · ICL7107 · 7-Segment Displays · Analog Electronics · Proteus · EasyEDA · PCB Design · PCB Fabrication · Hardware Testing**
+
+---
+
+## Contributors
+
+- **Dulwan Dahan**
+- **U. S. T. Perera**
+
+Group 1 — IE2044 Final Assignment
+
+---
+
+## Notes
+
+- This repository documents a **group academic project**.
+- The original assignment report contains additional details on simulation, testing, PCB design, and fabrication.
+- The full report and native project files can be added later if you decide they are appropriate for public release.
